@@ -1,0 +1,28 @@
+; Engine configuration file.
+
+config_version=5
+
+[application]
+
+config/name="screensaver_module_tests"
+config/features=PackedStringArray("4.4", "Forward Plus")
+run/main_scene="res://examples/main.tscn"
+
+[blazium]
+
+screensaver/enabled=true
+screensaver/configure_scene="res://examples/configure.tscn"
+screensaver/unlock_scene="res://examples/unlock.tscn"
+screensaver/change_password_scene="res://examples/change_password.tscn"
+screensaver/password_enabled=false
+screensaver/lock_workstation_on_exit=false
+screensaver/quit_on_input=true
+screensaver/quit_on_mouse_move_threshold=5
+screensaver/cover_all_screens=true
+screensaver/cover_mode="virtual"
+screensaver/screen=-1
+
+[display]
+
+window/size/borderless=true
+window/size/mode=0

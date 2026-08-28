@@ -1,0 +1,45 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://examples/configure.gd" id="1_cfg"]
+
+[node name="Configure" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1_cfg")
+
+[node name="Panel" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -160.0
+offset_top = -90.0
+offset_right = 160.0
+offset_bottom = 90.0
+
+[node name="VBox" type="VBoxContainer" parent="Panel"]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="Panel/VBox"]
+layout_mode = 2
+text = "Screensaver Setup"
+
+[node name="PasswordProtect" type="CheckBox" parent="Panel/VBox"]
+layout_mode = 2
+text = "Password protect"
+
+[node name="ChangePassword" type="Button" parent="Panel/VBox"]
+layout_mode = 2
+text = "Change Password"
+
+[node name="OK" type="Button" parent="Panel/VBox"]
+layout_mode = 2
+text = "OK"
+
+[connection signal="toggled" from="Panel/VBox/PasswordProtect" to="." method="_on_password_protect_toggled"]
+[connection signal="pressed" from="Panel/VBox/ChangePassword" to="." method="_on_change_password_pressed"]
+[connection signal="pressed" from="Panel/VBox/OK" to="." method="_on_ok_pressed"]
